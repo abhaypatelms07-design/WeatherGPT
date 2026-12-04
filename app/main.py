@@ -32,6 +32,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://weather-gpt-frontend-five.vercel.app",
+        "https://localhost",        # Capacitor Android (Capacitor 6+)
+        "capacitor://localhost",    # Capacitor iOS (future-proofing)
         "http://localhost:8000",
         "http://localhost:5500",
     ],
