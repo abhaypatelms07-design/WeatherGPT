@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PS C:\Users\Dell\OneDrive\Desktop\Weather gpt - Copy\weathergpt> &amp; \"C:\Program Files\nodejs\npx.cmd\" cap init\'\"node\"\' is not recognized as an internal or external command,operable program or batch file.PS C:\Users\Dell\OneDrive\Desktop\Weather gpt - Copy\weathergpt> $env:Path = \"C:\Program Files\nodejs;\" + $env:Path; &amp; \"C:\Program Files\nodejs\npx.cmd\" cap init[?] What is the name of your app?    This should be a human-friendly app name, like what you\'d see in the App Store.? Name » weathergpt</string>
+    <string name="title_activity_main">PS C:\Users\Dell\OneDrive\Desktop\Weather gpt - Copy\weathergpt> &amp; \"C:\Program Files\nodejs\npx.cmd\" cap init\'\"node\"\' is not recognized as an internal or external command,operable program or batch file.PS C:\Users\Dell\OneDrive\Desktop\Weather gpt - Copy\weathergpt> $env:Path = \"C:\Program Files\nodejs;\" + $env:Path; &amp; \"C:\Program Files\nodejs\npx.cmd\" cap init[?] What is the name of your app?    This should be a human-friendly app name, like what you\'d see in the App Store.? Name » weathergpt</string>
+    <string name="package_name">com.weathergpt.app</string>
+    <string name="custom_url_scheme">com.weathergpt.app</string>
+</resources>
